@@ -1,0 +1,28 @@
+# 敏感配置
+.env
+
+# 本地临时测试文件
+test_verify.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flask / Werkzeug
+*.log
+instance/
